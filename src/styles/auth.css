@@ -1,0 +1,72 @@
+.auth-container {
+  background: #ffffff; /* white container */
+  width: 520px;        /* bigger container */
+  padding: 60px 55px; /* spacious */
+  border-radius: 26px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* LOGO */
+.logo {
+  width: 85px;
+  margin-bottom: 16px;
+}
+
+/* TITLE */
+.title {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 35px;
+  color: #0b1d3a;
+}
+
+/* INPUT FIELDS */
+.input {
+  width: 100%;
+  padding: 18px;        /* bigger inputs */
+  margin-bottom: 20px;
+  border-radius: 10px;
+  border: none;
+  background: #e9ecef;
+  outline: none;
+  font-size: 16px;
+}
+
+/* FORGOT PASSWORD */
+.forgot {
+  font-size: 14px;
+  text-align: left;
+  margin-bottom: 30px;
+  color: #3b5bdb;   /* soft blue */
+  cursor: pointer;
+}
+
+.forgot:hover {
+  text-decoration: underline;
+}
+
+/* BUTTON */
+.button {
+  width: 100%;
+  padding: 18px;        /* bigger button */
+  background: #0b1d3a;
+  color: #ffffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.button:hover {
+  opacity: 0.9;
+}
+
+/* BACK LINK */
+.back {
+  margin-top: 30px;
+  font-size: 14px;
+  cursor: pointer;
+  color: #0b1d3a;
+}
